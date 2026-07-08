@@ -1,0 +1,29 @@
+Frontend:
+- React Native CLI
+- TypeScript
+
+Backend:
+- Java 21
+- Spring Boot
+- Spring Security
+- Spring Data JPA
+
+Database:
+- PostgreSQL
+
+Auth:
+- Kakao Login
+- JWT
+- Refresh Token
+
+Storage:
+- MinIO
+
+Notification:
+- Firebase Cloud Messaging
+
+Docs / Infra / Tooling:
+- Swagger
+- Docker Compose
+- Git / GitHub
+- VS Code
