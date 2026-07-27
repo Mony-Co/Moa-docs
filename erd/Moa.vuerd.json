@@ -4,8 +4,8 @@
   "settings": {
     "width": 3000,
     "height": 2400,
-    "scrollTop": -360.945,
-    "scrollLeft": -408.6446,
+    "scrollTop": -400,
+    "scrollLeft": -347.6115,
     "zoomLevel": 0.76,
     "show": 495,
     "database": 16,
@@ -1374,19 +1374,19 @@
         "id": "col_daily_representative_moods_created_at",
         "tableId": "table_daily_representative_moods",
         "name": "CREATED_AT",
-        "comment": "",
+        "comment": "최초작성일시",
         "dataType": "timestamptz",
         "default": "now()",
         "options": 8,
         "ui": {
           "keys": 0,
           "widthName": 68,
-          "widthComment": 60,
+          "widthComment": 74,
           "widthDataType": 68,
           "widthDefault": 60
         },
         "meta": {
-          "updateAt": 1782737981895,
+          "updateAt": 1784550943584,
           "createAt": 1782396143614
         }
       },
@@ -1394,19 +1394,19 @@
         "id": "col_daily_representative_moods_updated_at",
         "tableId": "table_daily_representative_moods",
         "name": "UPDATED_AT",
-        "comment": "",
+        "comment": "최종수정일시",
         "dataType": "timestamptz",
         "default": "now()",
         "options": 8,
         "ui": {
           "keys": 0,
           "widthName": 71,
-          "widthComment": 60,
+          "widthComment": 74,
           "widthDataType": 68,
           "widthDefault": 60
         },
         "meta": {
-          "updateAt": 1782737986825,
+          "updateAt": 1784550946216,
           "createAt": 1782396143614
         }
       },
@@ -2931,7 +2931,7 @@
           "columnIds": [
             "uEfiSXxTRC5QNiDkEkQl_"
           ],
-          "x": 459.8331,
+          "x": 471.8331,
           "y": 548.4476,
           "direction": 2
         },
@@ -2987,7 +2987,7 @@
           "columnIds": [
             "PaDcALk4TKR0lZuLRND29"
           ],
-          "x": 459.8331,
+          "x": 471.8331,
           "y": 448.4476,
           "direction": 2
         },
@@ -3362,70 +3362,6 @@
         "meta": {
           "updateAt": 1782741614560,
           "createAt": 1782741614560
-        }
-      },
-      "ObMaAvZy1qpUUiEFiUqYl": {
-        "id": "ObMaAvZy1qpUUiEFiUqYl",
-        "identification": true,
-        "relationshipType": 4,
-        "startRelationshipType": 2,
-        "start": {
-          "tableId": "table_posts",
-          "columnIds": [
-            "Tt-LKJz3ieCCKNfJQnKFV",
-            "CAfLsOtFx6A5ophq78zkZ",
-            "col_posts_id"
-          ],
-          "x": 1162.1621,
-          "y": 387.9308,
-          "direction": 4
-        },
-        "end": {
-          "tableId": "t0xOdGyxvg0MeKUJIGGOf",
-          "columnIds": [
-            "UgN0FuwyTXSwkf7EbXpoA",
-            "Y7Crp1z3IR0HsocBDlN8O",
-            "_6zQM9X_rFnIgEzuCs_kS"
-          ],
-          "x": 1209.5507,
-          "y": 287.61199999999997,
-          "direction": 1
-        },
-        "meta": {
-          "updateAt": 1783513270656,
-          "createAt": 1783513270656
-        }
-      },
-      "k9FwlSQhHw2PA3BSDyfOy": {
-        "id": "k9FwlSQhHw2PA3BSDyfOy",
-        "identification": true,
-        "relationshipType": 4,
-        "startRelationshipType": 2,
-        "start": {
-          "tableId": "table_posts",
-          "columnIds": [
-            "Tt-LKJz3ieCCKNfJQnKFV",
-            "CAfLsOtFx6A5ophq78zkZ",
-            "col_posts_id"
-          ],
-          "x": 1014.1884,
-          "y": 488.0185666666667,
-          "direction": 1
-        },
-        "end": {
-          "tableId": "t0xOdGyxvg0MeKUJIGGOf",
-          "columnIds": [
-            "2hrdKESj4w709YWgtxxnt",
-            "UgK6yf54w3363oFcwcL3h",
-            "4OWYv4SQArTIU5R6PwHaX"
-          ],
-          "x": 913.7614,
-          "y": 533.9802,
-          "direction": 2
-        },
-        "meta": {
-          "updateAt": 1783513339157,
-          "createAt": 1783513339157
         }
       },
       "2R3Fpg_evnMTUEKyt-ym6": {
