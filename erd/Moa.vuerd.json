@@ -4,8 +4,8 @@
   "settings": {
     "width": 3000,
     "height": 2400,
-    "scrollTop": -400,
-    "scrollLeft": -347.6115,
+    "scrollTop": -312,
+    "scrollLeft": -719.6115,
     "zoomLevel": 0.76,
     "show": 495,
     "database": 16,
@@ -1897,16 +1897,16 @@
         "comment": "그룹ID",
         "dataType": "BIGSERIAL",
         "default": "",
-        "options": 10,
+        "options": 0,
         "ui": {
-          "keys": 3,
+          "keys": 2,
           "widthName": 60,
           "widthComment": 60,
           "widthDataType": 60,
           "widthDefault": 60
         },
         "meta": {
-          "updateAt": 1783512895402,
+          "updateAt": 1787058052304,
           "createAt": 1782738397191
         }
       },
@@ -2006,7 +2006,7 @@
           "widthDefault": 60
         },
         "meta": {
-          "updateAt": 1783513656295,
+          "updateAt": 1787058100803,
           "createAt": 1782739211422
         }
       },
@@ -2942,9 +2942,9 @@
       },
       "iD8vKzg4GYWDZs7pwZbVP": {
         "id": "iD8vKzg4GYWDZs7pwZbVP",
-        "identification": true,
+        "identification": false,
         "relationshipType": 4,
-        "startRelationshipType": 2,
+        "startRelationshipType": 1,
         "start": {
           "tableId": "table_groups",
           "columnIds": [
