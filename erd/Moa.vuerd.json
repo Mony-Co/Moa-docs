@@ -42,7 +42,8 @@
       "table_questions",
       "table_question_recipients",
       "table_reactions",
-      "t0xOdGyxvg0MeKUJIGGOf"
+      "t0xOdGyxvg0MeKUJIGGOf",
+      "table_question_targets"
     ],
     "relationshipIds": [
       "xiCVhxBQ365JJD5Xh3TN5",
@@ -62,7 +63,9 @@
       "6K6dhq9tS1kIqXkhaEPn2",
       "E8f2X0a_5sJJUKyNVFf4D",
       "2R3Fpg_evnMTUEKyt-ym6",
-      "ErVJpFTFHZrnhXHGCpjL0"
+      "ErVJpFTFHZrnhXHGCpjL0",
+      "rel_question_target_question",
+      "rel_question_target_user"
     ],
     "indexIds": [],
     "memoIds": []
@@ -431,7 +434,7 @@
       "table_reactions": {
         "id": "table_reactions",
         "name": "REACTION",
-        "comment": "공감",
+        "comment": "공감(글·사용자·종류 조합 유일)",
         "columnIds": [
           "2pS85qNmLOqMWbbGTM64j",
           "npMhW252NY-oacP3YUGSJ",
@@ -469,6 +472,7 @@
         "name": "COMMENT",
         "comment": "댓글",
         "columnIds": [
+          "col_comments_id",
           "sC5FnkRfbgwfT8t__jw5M",
           "ZLfVU2NUfUJlQmYT0m4ix",
           "MjQc5yWHg2hgVwFVgG5E7",
@@ -488,6 +492,7 @@
           "2hrdKESj4w709YWgtxxnt",
           "UgK6yf54w3363oFcwcL3h",
           "4OWYv4SQArTIU5R6PwHaX",
+          "col_comments_id",
           "sC5FnkRfbgwfT8t__jw5M",
           "ZLfVU2NUfUJlQmYT0m4ix",
           "MjQc5yWHg2hgVwFVgG5E7",
@@ -506,6 +511,33 @@
         "meta": {
           "updateAt": 1783513731790,
           "createAt": 1783513005599
+        }
+      },
+      "table_question_targets": {
+        "id": "table_question_targets",
+        "name": "QUESTION_RECIPIENT",
+        "comment": "질문 수신자",
+        "columnIds": [
+          "col_question_target_id",
+          "col_question_target_question_id",
+          "col_question_target_user_id"
+        ],
+        "seqColumnIds": [
+          "col_question_target_id",
+          "col_question_target_question_id",
+          "col_question_target_user_id"
+        ],
+        "ui": {
+          "x": 820,
+          "y": 1350,
+          "zIndex": 2,
+          "widthName": 140,
+          "widthComment": 80,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1791892999179,
+          "createAt": 1791892999179
         }
       }
     },
@@ -1694,7 +1726,7 @@
         "id": "col_reactions_reaction_type",
         "tableId": "table_reactions",
         "name": "reaction_type",
-        "comment": "",
+        "comment": "공감 종류(LIKE, CHEER, HUG)",
         "dataType": "varchar(20)",
         "default": "",
         "options": 8,
@@ -2810,6 +2842,26 @@
           "createAt": 1783513378396
         }
       },
+      "col_comments_id": {
+        "id": "col_comments_id",
+        "tableId": "t0xOdGyxvg0MeKUJIGGOf",
+        "name": "COMMENT_ID",
+        "comment": "댓글ID",
+        "dataType": "BIGSERIAL",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791893700000,
+          "createAt": 1791893700000
+        }
+      },
       "sC5FnkRfbgwfT8t__jw5M": {
         "id": "sC5FnkRfbgwfT8t__jw5M",
         "tableId": "t0xOdGyxvg0MeKUJIGGOf",
@@ -2817,9 +2869,9 @@
         "comment": "그룹ID",
         "dataType": "BIGSERIAL",
         "default": "",
-        "options": 10,
+        "options": 8,
         "ui": {
-          "keys": 3,
+          "keys": 2,
           "widthName": 60,
           "widthComment": 60,
           "widthDataType": 60,
@@ -2837,9 +2889,9 @@
         "comment": "게시글ID",
         "dataType": "BIGSERIAL",
         "default": "",
-        "options": 10,
+        "options": 8,
         "ui": {
-          "keys": 3,
+          "keys": 2,
           "widthName": 60,
           "widthComment": 60,
           "widthDataType": 60,
@@ -2857,7 +2909,7 @@
         "comment": "내용",
         "dataType": "text",
         "default": "",
-        "options": 0,
+        "options": 8,
         "ui": {
           "keys": 0,
           "widthName": 60,
@@ -2908,6 +2960,66 @@
         "meta": {
           "updateAt": 1783513732653,
           "createAt": 1783513731790
+        }
+      },
+      "col_question_target_id": {
+        "id": "col_question_target_id",
+        "tableId": "table_question_targets",
+        "name": "ID",
+        "comment": "질문 수신자 ID",
+        "dataType": "BIGSERIAL",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 100,
+          "widthComment": 80,
+          "widthDataType": 70,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791892999179,
+          "createAt": 1791892999179
+        }
+      },
+      "col_question_target_question_id": {
+        "id": "col_question_target_question_id",
+        "tableId": "table_question_targets",
+        "name": "QUESTION_ID",
+        "comment": "질문 ID",
+        "dataType": "BIGINT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 100,
+          "widthComment": 80,
+          "widthDataType": 70,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791892999179,
+          "createAt": 1791892999179
+        }
+      },
+      "col_question_target_user_id": {
+        "id": "col_question_target_user_id",
+        "tableId": "table_question_targets",
+        "name": "USER_ID",
+        "comment": "수신자 ID",
+        "dataType": "BIGINT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 100,
+          "widthComment": 80,
+          "widthDataType": 70,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1791892999179,
+          "createAt": 1791892999179
         }
       }
     },
@@ -3394,7 +3506,7 @@
       },
       "ErVJpFTFHZrnhXHGCpjL0": {
         "id": "ErVJpFTFHZrnhXHGCpjL0",
-        "identification": true,
+        "identification": false,
         "relationshipType": 4,
         "startRelationshipType": 2,
         "start": {
@@ -3420,6 +3532,62 @@
         "meta": {
           "updateAt": 1783513667993,
           "createAt": 1783513667993
+        }
+      },
+      "rel_question_target_question": {
+        "id": "rel_question_target_question",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table_questions",
+          "columnIds": [
+            "col_questions_id"
+          ],
+          "x": 401.974,
+          "y": 937.6376,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "table_question_targets",
+          "columnIds": [
+            "col_question_target_question_id"
+          ],
+          "x": 820,
+          "y": 1380,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1791892999179,
+          "createAt": 1791892999179
+        }
+      },
+      "rel_question_target_user": {
+        "id": "rel_question_target_user",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table_users",
+          "columnIds": [
+            "col_users_id"
+          ],
+          "x": 802.5785,
+          "y": 1054.549,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "table_question_targets",
+          "columnIds": [
+            "col_question_target_user_id"
+          ],
+          "x": 820,
+          "y": 1420,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1791892999179,
+          "createAt": 1791892999179
         }
       }
     },
